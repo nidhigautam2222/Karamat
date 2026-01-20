@@ -14,9 +14,7 @@ class FirstScreen : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.firstscreen)
 
-
         val signUpText: TextView = findViewById(R.id.text)
-
 
         signUpText.setOnClickListener {
             val intent = Intent(this, SecondScreen::class.java)
@@ -43,6 +41,5 @@ class FirstScreen : AppCompatActivity() {
                 startActivity(intent)
             }
         }
-
     }
 }
